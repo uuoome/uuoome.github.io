@@ -1,8 +1,13 @@
-:root{color-scheme:dark}
-body{margin:0;background:#0f4c4a;color:#fff6e3;font:18px/1.6 system-ui,sans-serif}
+body{margin:0;background:#faf5ea;color:#2a2320;font:18px/1.6 system-ui,sans-serif}
 main{max-width:40rem;margin:0 auto;padding:3rem 1.25rem 4rem}
-h1{font-size:2.2rem;line-height:1.15;margin:0 0 .5rem}
+h1{font-size:2.4rem;line-height:1.15;margin:0 0 .5rem}
 h2{font-size:1.25rem;margin:2.2rem 0 .4rem}
+h3{font-size:1.2rem;line-height:1.3;margin:0}
 p,ul{margin:.5rem 0}
 li{margin:.3rem 0}
-a{color:#ffb727}
+a{color:#0f5e5a}
+.games{list-style:none;padding:0}
+.games li{display:flex;gap:1.1rem;align-items:flex-start;margin:1.2rem 0}
+.games img{flex:none;border-radius:22%}
+.games p{margin:.3rem 0}
+.games p:last-child{font-weight:600}
